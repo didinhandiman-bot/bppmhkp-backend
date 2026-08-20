@@ -7,7 +7,7 @@ const app = express();
 
 // Middleware Utama
 app.use(cors({
-  origin: 'http://localhost:5173', // URL frontend React Anda
+  origin: ['https://bppmhkp.online', 'http://localhost:5173'], // URL frontend React Anda
   credentials: true
 }));
 app.use(express.json());
