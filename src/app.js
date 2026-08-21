@@ -20,6 +20,6 @@ app.get('/', (req, res) => {
 });
 
 // API Routes Prefix
-app.use('/api/auth', authRoutes); // 👈 Daftarkan ke prefix /api/auth
+app.use('/', authRoutes); // 👈 Daftarkan ke prefix /api/auth
 
 module.exports = app;
