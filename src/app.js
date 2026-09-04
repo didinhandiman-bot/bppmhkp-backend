@@ -7,7 +7,7 @@ const app = express();
 
 // Middleware Utama
 app.use(cors({
-  origin: ['https://bppmhkp.online', 'http://localhost:5173'], // URL frontend React Anda
+  origin: ['https://bppmhkp.online', 'http://localhost:5173', 'http://192.168.9.151:5173'], // URL frontend React Anda
   credentials: true
 }));
 app.use(express.json());
@@ -20,6 +20,6 @@ app.get('/', (req, res) => {
 });
 
 // API Routes Prefix
-app.use('/', authRoutes); // 👈 Daftarkan ke prefix /api/auth
+app.use('/auth', authRoutes); // 👈 Daftarkan ke prefix /api/auth
 
 module.exports = app;
